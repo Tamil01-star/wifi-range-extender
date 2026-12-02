@@ -1,0 +1,14 @@
+# Build artifacts (ESP-IDF)
+esp32_wifi_repeater/build/
+esp32_wifi_repeater/sdkconfig
+esp32_wifi_repeater/sdkconfig.old
+
+# Arduino IDE build artifacts
+*.bin
+*.elf
+*.map
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
